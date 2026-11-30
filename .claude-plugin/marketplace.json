@@ -1,0 +1,35 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "agentsready",
+  "owner": {
+    "name": "AgentsReady",
+    "url": "https://agentsready.dev"
+  },
+  "metadata": {
+    "description": "Free AEO audit and agent-readiness plugin for Claude Code, powered by the AgentsReady MCP server.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "agentsready",
+      "source": "./plugins/agentsready",
+      "description": "Run a free AEO audit across 20 buyer questions, trace wrong AI facts to their source page, and fix agent-readiness gaps with the free AgentsReady MCP server.",
+      "version": "1.0.0",
+      "author": {
+        "name": "AgentsReady",
+        "url": "https://agentsready.dev"
+      },
+      "homepage": "https://agentsready.dev/skill",
+      "repository": "https://github.com/itspsneha/agentsready-plugin",
+      "license": "MIT",
+      "keywords": [
+        "aeo",
+        "geo",
+        "ai-search",
+        "agent-readiness",
+        "llms-txt",
+        "mcp"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agentsready": {
+      "type": "http",
+      "url": "https://agentsready.dev/mcp"
+    }
+  }
+}

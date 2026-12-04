@@ -4,7 +4,7 @@ description: Run a free Answer Engine Optimization (AEO) and AI search visibilit
 license: MIT
 metadata:
   author: AgentsReady (agentsready.dev)
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Run an AEO audit
@@ -86,8 +86,9 @@ Include these sections:
 2. **20-question results table**: number, group, buyer question, result (`Recommended` / `Cited` / `Mentioned` / `Absent`), competitors named, and short notes.
 3. **Wrong facts traced**: each wrong claim, the verified right fact (from the repo or the user), the exact source URL, and `Own site` vs `Third-party`.
 4. **Technical audit**: AgentsReady score, AI crawler access (`robots.txt` and bot walls), `llms.txt`, structured data (JSON-LD), sitemap, server rendering, and top gaps from `check_site` and `get_fixes`.
-5. **Ranked fix list**: ordered highest impact first and grouped into four buckets:
+5. **Ranked fix list**: ordered highest impact first and grouped into five buckets:
    - **Technical**: crawler rules, bot walls, server rendering, JSON-LD schema, `llms.txt`, sitemap, markdown docs.
+   - **Indexing**: get the site into the search indexes assistants draw on. Claude's web search uses Brave's index: if `site:<domain>` on Brave Search shows nothing or misses key pages, the first fix is to submit the homepage at https://search.brave.com/submit-url (one URL; Brave follows internal links, and the form has a human check, so the user submits it).
    - **Page edit**: updating existing pages to fix traced wrong facts, sharpen pricing or limits tables, and add clear quotable answers with "as of" dates.
    - **New page**: missing comparison, use-case, integration, or pricing pages where competitors won citations instead.
    - **Outreach**: third-party pages repeating stale facts or competitor roundups missing the brand, with exact URLs and what to request.

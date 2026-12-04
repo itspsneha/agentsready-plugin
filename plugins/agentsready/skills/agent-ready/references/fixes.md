@@ -84,6 +84,7 @@ Agents read the accessibility tree.
 - **Free tier or test keys (3):** test keys or free credits, stated in the docs.
 
 ## Also worth doing (not scored, often in the checklist)
+- **Submit the homepage to Brave Search.** Claude's web search runs on Brave's index (Anthropic lists Brave Search as its web search subprocessor). Paste `https://example.com/` into https://search.brave.com/submit-url. One URL is enough: Brave has no sitemap upload and its crawler follows internal links from the homepage, so a working sitemap and internal links matter more than submitting pages one by one. The form has a human check, so the user submits it. Brave won't crawl a page Googlebot is blocked from, so keep Googlebot allowed. Re-submit after a launch or a big change. **Verify:** search Brave for `site:example.com` a few days later.
 - `/.well-known/security.txt` with a `Contact:` and `Expires:`.
 - A public status page, linked from the footer.
 - Errors with stable codes, a fix in the message and a docs link (API sites).

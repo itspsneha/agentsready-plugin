@@ -16,4 +16,4 @@ Follow the `agent-ready` skill workflow (`${CLAUDE_PLUGIN_ROOT}/skills/agent-rea
    - **Ask for explicit user approval before modifying `robots.txt` crawler access rules, WAF, firewall, or bot-protection rules.** Preserve private-path `Disallow` rules (such as `/admin`, `/api`, `/account`, or internal routes), deliberate training-crawler choices (`GPTBot`, `ClaudeBot`, `Google-Extended`, `CCBot`), and any other sensitive configuration. Never weaken security.
    - Never invent facts, prices, dates, or claims. Pull everything from the repo or ask the user.
    - Keep changes small and reviewable, split by area.
-5. **Verify and re-score**: run the verification check for each change locally or on a preview URL, re-score with `check_site`, and report before vs after plus what remains for a human.
+5. **Verify and re-score**: run the verification check for each change locally or on a preview URL, re-score with `check_site` and `"fresh": true` (without it you get the saved result from up to 24 hours ago), and report before vs after plus what remains for a human.

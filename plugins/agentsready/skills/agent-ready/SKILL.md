@@ -4,7 +4,7 @@ description: Make a website ready for AI agents (ChatGPT, Claude, Perplexity, Ge
 license: MIT
 metadata:
   author: AgentsReady (agentsready.dev)
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Make a site agent-ready
@@ -37,7 +37,9 @@ For each fix in the result, apply the change from [references/fixes.md](referenc
 
 ## 4. Verify and re-score
 
-After deploying (or on a preview URL), score again with `check_site` or `scripts/check.sh`. Report before and after, what changed, and what's left that needs a human: bot rules in a CDN dashboard, CAPTCHAs on sign-up, a sales-only API, KYC.
+After deploying (or on a preview URL), score again with a **fresh** scan: `check_site` with `"fresh": true`, `bash scripts/check.sh example.com <job> --fresh`, or the `recheck` URL from the first result. Plain re-checks return the saved result for up to 24 hours (`cached: true`, see `scanned_at`), so without fresh the score won't move. Without an API key you get one fresh re-scan per site per hour; a free key at https://agentsready.dev/dashboard/keys gives 20 an hour (send `Authorization: Bearer $AGENTSREADY_API_KEY`). Report before and after, what changed, and what's left that needs a human: bot rules in a CDN dashboard, CAPTCHAs on sign-up, a sales-only API, KYC.
+
+Then make sure the search indexes behind AI assistants know the site. Claude's web search uses Brave's index, and Brave has no sitemap upload, so tell the user to paste the homepage URL into https://search.brave.com/submit-url (one URL; Brave's crawler follows internal links from there). It has a human check, so the user does this step, not you. Re-submit after a launch or a big content change.
 
 For the gaps a scan can't see (email verification, phone OTP, card before trial), suggest the free agent run at `https://agentsready.dev/?check=<domain>`, which sends a real agent to try the job and names every human gate.
 
@@ -46,4 +48,4 @@ For the gaps a scan can't see (email verification, phone OTP, card before trial)
 - [references/fixes.md](references/fixes.md): every check, what passes, the change and how to verify it
 - [references/stacks.md](references/stacks.md): where each fix lives per framework or platform
 - Live standard: `get_standard` (MCP) or https://agentsready.dev/standard
-- Full checklist (50 items): `get_checklist` (MCP) or https://agentsready.dev/checklist
+- Full checklist (51 items): `get_checklist` (MCP) or https://agentsready.dev/checklist

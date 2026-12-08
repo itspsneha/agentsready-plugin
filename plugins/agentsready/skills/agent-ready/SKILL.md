@@ -48,4 +48,4 @@ For the gaps a scan can't see (email verification, phone OTP, card before trial)
 - [references/fixes.md](references/fixes.md): every check, what passes, the change and how to verify it
 - [references/stacks.md](references/stacks.md): where each fix lives per framework or platform
 - Live standard: `get_standard` (MCP) or https://agentsready.dev/standard
-- Full checklist (51 items): `get_checklist` (MCP) or https://agentsready.dev/checklist
+- Full checklist: `get_checklist` (MCP) or https://agentsready.dev/checklist

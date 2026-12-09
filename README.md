@@ -1,5 +1,7 @@
 # AgentsReady plugin for Claude Code
 
+[![AgentsReady MCP connector](https://glama.ai/mcp/connectors/dev.agentsready/agentsready/badges/score.svg)](https://glama.ai/mcp/connectors/dev.agentsready/agentsready)
+
 Public MIT distribution of the AgentsReady Claude Code plugin and marketplace.
 
 Install in Claude Code:
